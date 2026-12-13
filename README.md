@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/rachid-kherbech/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:rachidkherbech@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://wa.me/+212771907202"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://github.com/industry4.0engineer"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/yoorax"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
@@ -93,12 +93,12 @@ I specialize in building end-to-end data pipelines, full-stack digitalization pl
 ### <img src="https://api.iconify.design/mdi:chart-line.svg?color=%236366F1" width="28" height="28" align="center"/> GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=industry4.0engineer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27" alt="Rachid's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=industry4.0engineer&theme=tokyonight&hide_border=true&background=1A1B27" alt="Rachid's GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yoorax&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27" alt="Rachid's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yoorax&theme=tokyonight&hide_border=true&background=1A1B27" alt="Rachid's GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=industry4.0engineer&theme=tokyonight&bg_color=1A1B27&hide_border=true" alt="Rachid's Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yoorax&theme=tokyonight&bg_color=1A1B27&hide_border=true" alt="Rachid's Activity Graph" width="100%" />
 </p>
 
 ---
